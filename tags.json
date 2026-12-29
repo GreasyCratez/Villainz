@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "villainz",
+  "kind": "instrument",
+  "style": "wavetable",
+  "family": "Synth",
+  "tags": [
+    "virtual-analog",
+    "digital",
+    "polyphonic",
+    "arpeggiator",
+    "pads",
+    "bass",
+    "lead"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
